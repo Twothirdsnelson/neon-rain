@@ -1,0 +1,15 @@
+{
+  "name": "neon-rain",
+  "version": "0.3.0",
+  "description": "A rain-slicked city night theme: deep charcoal, magenta and cyan neon, falling rain.",
+  "license": "MIT",
+  "userConfig": {
+    "rain": {
+      "type": "string",
+      "title": "Rain intensity",
+      "description": "How hard the rain falls in the backdrop",
+      "options": ["low", "medium", "heavy"],
+      "default": "low"
+    }
+  }
+}
